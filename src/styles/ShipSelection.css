@@ -1,0 +1,37 @@
+.ship-selection {
+  margin-bottom: 20px;
+}
+
+.ships-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ship-button {
+  padding: 8px 16px;
+  border: 2px solid #666;
+  background-color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ship-button:hover:not(:disabled) {
+  background-color: #eee;
+}
+
+.ship-button.selected {
+  background-color: #666;
+  color: white;
+}
+
+.ship-button.placed {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ship-button:disabled {
+  border-color: #ccc;
+  background-color: #f0f0f0;
+}

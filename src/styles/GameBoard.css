@@ -1,0 +1,67 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  grid-template-rows: repeat(10, 40px);
+  gap: 1px;
+  background-color: #ccc;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.cell {
+  background-color: #fff;
+  border: 1px solid #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cell:hover {
+  background-color: #f0f0f0;
+}
+
+.cell.ship {
+  background-color: #666;
+}
+
+.cell.hit {
+  background-color: #ff4444;
+}
+
+.cell.miss {
+  background-color: #44aaff;
+}
+
+.cell.preview-valid {
+  background-color: rgba(76, 175, 80, 0.3);
+  border: 2px solid #4CAF50;
+}
+
+.cell.preview-invalid {
+  background-color: rgba(244, 67, 54, 0.3);
+  border: 2px solid #F44336;
+}
+
+.start-game-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.start-game-button:hover {
+  background-color: #45a049;
+}
